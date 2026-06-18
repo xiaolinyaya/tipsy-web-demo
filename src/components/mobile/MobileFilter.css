@@ -1,0 +1,129 @@
+.m-filter-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 500;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  animation: mFadeIn 0.2s ease;
+}
+
+@keyframes mFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes mSlideUp {
+  from { transform: translateY(100%); }
+  to { transform: translateY(0); }
+}
+
+.m-filter-sheet {
+  width: 100%;
+  max-width: 430px;
+  max-height: 70vh;
+  background: #1e1418;
+  border-radius: 20px 20px 0 0;
+  display: flex;
+  flex-direction: column;
+  animation: mSlideUp 0.25s ease;
+}
+
+.m-filter-handle {
+  width: 36px;
+  height: 4px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 2px;
+  margin: 10px auto 0;
+}
+
+.m-filter-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px 12px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.m-filter-title {
+  font-size: 17px;
+  font-weight: 600;
+  color: #fff;
+  margin: 0;
+}
+
+.m-filter-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.m-filter-clear {
+  background: none;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: rgba(255, 255, 255, 0.6);
+  padding: 5px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.m-filter-clear:active {
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.m-filter-close {
+  background: none;
+  border: none;
+  color: rgba(255, 255, 255, 0.5);
+  padding: 4px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.m-filter-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.m-filter-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.45);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 10px;
+}
+
+.m-filter-opts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.m-filter-opt {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: rgba(255, 255, 255, 0.6);
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.m-filter-opt:active {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.m-filter-opt.selected {
+  background: rgba(192, 96, 64, 0.25);
+  border-color: rgba(192, 96, 64, 0.5);
+  color: #e8a080;
+  font-weight: 500;
+}

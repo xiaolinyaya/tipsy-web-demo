@@ -1,0 +1,8 @@
+.mobile-app {
+  max-width: 430px;
+  margin: 0 auto;
+  min-height: 100vh;
+  background: #1a1014;
+  position: relative;
+  overflow-x: hidden;
+}

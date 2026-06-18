@@ -1,0 +1,104 @@
+.tab-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px 0 80px;
+  height: 48px;
+  background: #1a1014;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.tab-nav-left {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.tab-item {
+  background: none;
+  border: none;
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 14px;
+  padding: 8px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.tab-item:hover {
+  color: rgba(255, 255, 255, 0.8);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.tab-item.active {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  font-weight: 500;
+}
+
+.tab-nav-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.limitless-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.limitless-label {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.toggle-switch {
+  width: 36px;
+  height: 20px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.15);
+  position: relative;
+  transition: background 0.2s;
+}
+
+.toggle-switch.on {
+  background: #c06040;
+}
+
+.toggle-knob {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #fff;
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  transition: transform 0.2s;
+}
+
+.toggle-switch.on .toggle-knob {
+  transform: translateX(16px);
+}
+
+.filter-btn {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background: none;
+  border: none;
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 13px;
+  cursor: pointer;
+  padding: 4px 8px;
+}
+
+.filter-btn:hover {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.shield-btn {
+  color: rgba(255, 255, 255, 0.4);
+}
